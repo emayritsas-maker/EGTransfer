@@ -1,0 +1,67 @@
+EGTransfer Terms of Service
+
+Provider: Paixatz2 Studios (operated by a single individual)
+Last updated: December 23, 2026
+
+By creating an account or using EGTransfer (the "App"), you agree to these Terms. If you do not agree, do not use the App.
+
+1. What EGTransfer is
+
+EGTransfer is a free application that lets users send files to each other. Files are sent directly from one user's device to another (peer-to-peer). The provider's server is used only for accounts, friend lists, and for helping two devices connect. If a direct connection is not possible, traffic may pass through a relay server operated by a third party (Cloudflare). The provider does not store the files you transfer.
+
+2. Accounts
+An account needs only a username and a password. No email address or other personal details are collected.
+You may create as many accounts as you like.
+You are responsible for keeping your password safe. There is no password recovery by email.
+You must be old enough to enter into a binding agreement where you live. Children below the age required in their country must not use the App.
+The App does not offer account deletion. See Section 7.
+3. Your responsibility for what you send and receive
+You are fully responsible for the files you send, who you send them to, where you send them from, and how you use the App.
+Nobody is obliged to accept a friend request. If you accept a friend request or a transfer, you accept everything that comes from that person, and anything you receive is your own responsibility. Only accept from people you trust. You can block users at any time.
+Files from other users may contain viruses or harmful, illegal, or unwanted content. The provider does not scan, check, or review files. Scan files before opening them.
+Because transfers are peer-to-peer, the other user's device may be able to see your IP address.
+4. Acceptable use
+
+You must not use the App to:
+
+send illegal content, including child sexual abuse material, or content that infringes copyright or other rights;
+send malware or attempt to harm other users' devices or data;
+harass, threaten, or spam other users;
+abuse, overload, or attack the server or the relay, or try to bypass any limits;
+reverse engineer the App or bypass its updates or security.
+5. Limits on usage
+
+The relay service has a limited monthly data budget. The provider may therefore apply usage limits (for example, on file size or relay traffic) or limit, suspend, or stop the service at any time, with or without notice.
+
+6. Updates
+
+The App updates itself automatically and updates are mandatory. The provider may change the App and these Terms at any time. If you keep using the App after a change, you accept the new Terms.
+
+7. Data
+The provider stores your username, a securely hashed password, and the information needed for the App to work (such as your friend code, friends list, friend requests, and block list). Your IP address may be processed while you use the server and the relay.
+Account data is kept indefinitely and is not touched by the provider, until something breaks or the service is shut down. This is not a guarantee that data will always be available.
+Users cannot delete their own accounts.
+The provider may close an account only because of reports of misuse. The App currently has no reporting feature, and this may not change.
+Third-party services used to run the App: Firebase (Google), Render, and Cloudflare. Their own terms and privacy policies apply to the data they handle.
+8. Disclaimer
+
+The App is provided "as is" and "as available", without warranties of any kind. The provider does not guarantee that the App will be available, fast, secure, or error-free, or that files will arrive complete or undamaged. To the maximum extent permitted by law, the provider is not liable for lost or damaged files, malware, user behavior, or service interruptions. Nothing in these Terms excludes liability that cannot be excluded by law.
+
+9. Intellectual property
+
+Third-party components remain under their own licenses, as listed in THIRD-PARTY-NOTICES.txt distributed with the App or repository.
+
+10. Termination
+
+You may stop using the App at any time. The provider may suspend or close accounts or end the service at any time, in particular after reports of misuse.
+
+11. Governing law
+
+The App is available worldwide. These Terms are governed by the laws of Greece, where the provider is based, without affecting any mandatory consumer-protection rights you may have in your own country.
+
+12. Contact
+
+For any questions regarding these Terms, you may contact the provider through the following channels:
+- Website: https://sites.google.com/view/paixatz2
+- Email: paixatz2@gmail.com
+

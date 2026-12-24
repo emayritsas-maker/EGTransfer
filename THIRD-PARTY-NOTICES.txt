@@ -1,0 +1,53 @@
+EGTransfer - Third-Party Notices
+Copyright (c) 2026 Paixatz2 Studios
+
+This software includes the following open-source third-party libraries,
+used unmodified under their respective licenses:
+
+1. SIPSorcery & SIPSorceryMedia.Abstractions
+   License: BSD-3-Clause
+   Repository: https://github.com/sipsorcery-org/sipsorcery
+
+2. Newtonsoft.Json
+   License: MIT
+   Repository: https://github.com/JamesNK/Newtonsoft.Json
+
+3. BouncyCastle.Cryptography
+   License: MIT
+   Repository: https://github.com/bcgit/bc-csharp
+
+4. CommunityToolkit.HighPerformance
+   License: MIT
+   Repository: https://github.com/CommunityToolkit/dotnet
+
+5. WpfAnimatedGif
+   License: Apache-2.0
+   Repository: https://github.com/XamlAnimatedGif/WpfAnimatedGif
+
+6. websocket-sharp
+   License: MIT
+   Repository: https://github.com/sta/websocket-sharp
+
+7. Common.Logging & Common.Logging.Core
+   License: Apache-2.0
+   Repository: https://github.com/net-commons/common-logging
+
+8. Concentus
+   License: BSD-3-Clause
+   Repository: https://github.com/lostromb/concentus
+
+9. DnsClient
+   License: Apache-2.0
+   Repository: https://github.com/MichaCo/DnsClient.NET
+
+10. Makaretu.Dns & Makaretu.Dns.Multicast
+    License: MIT
+    Repository: https://github.com/richardschneider/net-dns
+
+11. SimpleBase
+    License: MIT
+    Repository: https://github.com/ssg/SimpleBase
+
+12. Microsoft .NET & System.* runtime libraries
+    License: MIT
+    Repository: https://github.com/dotnet/runtime
