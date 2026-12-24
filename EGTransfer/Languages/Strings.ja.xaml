@@ -1,0 +1,74 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="Str_Friends">フレンド</sys:String>
+    <sys:String x:Key="Str_Blocked">ブロック中</sys:String>
+    <sys:String x:Key="Str_ShowHideCode">フレンドコードの表示/非表示</sys:String>
+    <sys:String x:Key="Str_CopyCode">フレンドコードをコピー</sys:String>
+    <sys:String x:Key="Str_Settings">設定</sys:String>
+
+    <sys:String x:Key="Str_FriendRequests">フレンドリクエスト</sys:String>
+    <sys:String x:Key="Str_Unblock">ブロック解除</sys:String>
+    <sys:String x:Key="Str_Refresh">更新</sys:String>
+    <sys:String x:Key="Str_Accept">承認</sys:String>
+    <sys:String x:Key="Str_Decline">拒否</sys:String>
+    <sys:String x:Key="Str_SendFile">ファイルを送信</sys:String>
+    <sys:String x:Key="Str_Remove">削除</sys:String>
+    <sys:String x:Key="Str_AddFriend">フレンドを追加</sys:String>
+    <sys:String x:Key="Str_EnterCode">フレンドコードを入力:</sys:String>
+    <sys:String x:Key="Str_Add">追加</sys:String>
+    <sys:String x:Key="Str_Cancel">キャンセル</sys:String>
+
+    <sys:String x:Key="Str_LogIn">ログイン</sys:String>
+    <sys:String x:Key="Str_LoginTitle">アカウントにログイン</sys:String>
+    <sys:String x:Key="Str_Username">ユーザー名</sys:String>
+    <sys:String x:Key="Str_Password">パスワード</sys:String>
+    <sys:String x:Key="Str_ConfirmPassword">パスワードの確認</sys:String>
+    <sys:String x:Key="Str_Loading">読み込み中...</sys:String>
+    <sys:String x:Key="Str_NoAccount">アカウントをお持ちではありませんか？登録はこちら。</sys:String>
+    <sys:String x:Key="Str_HaveAccount">すでにアカウントをお持ちですか？ログインはこちら。</sys:String>
+    <sys:String x:Key="Str_CreateAccount">アカウント作成</sys:String>
+    <sys:String x:Key="Str_OK">OK</sys:String>
+
+    <sys:String x:Key="Str_SelectFile">ここにファイルを選択</sys:String>
+    <sys:String x:Key="Str_Send">送信</sys:String>
+    <sys:String x:Key="Str_SendingTitle">ファイル送信中</sys:String>
+    <sys:String x:Key="Str_SendingFile">ファイルを送信中...</sys:String>
+    <sys:String x:Key="Str_WaitingReceiver">受信者を待機中...</sys:String>
+
+    <sys:String x:Key="Str_SettingsTitle">アプリケーション設定</sys:String>
+    <sys:String x:Key="Str_StartWithWindows">Windows起動時に開始</sys:String>
+    <sys:String x:Key="Str_StartWithWindowsDesc">Windowsサインイン時にEGTransferを自動起動します。</sys:String>
+    <sys:String x:Key="Str_ThemeTitle">テーマ</sys:String>
+    <sys:String x:Key="Str_ThemeDesc">ライト、ダーク、またはWindowsと同期から選択します。</sys:String>
+    <sys:String x:Key="Str_ThemeLight">ライト</sys:String>
+    <sys:String x:Key="Str_ThemeDark">ダーク</sys:String>
+    <sys:String x:Key="Str_ThemeSystem">システム（自動）</sys:String>
+    <sys:String x:Key="Str_LanguageTitle">言語</sys:String>
+    <sys:String x:Key="Str_LanguageDesc">アプリケーションの言語を選択します。</sys:String>
+    <sys:String x:Key="Str_LangSystem">システム（自動）</sys:String>
+
+    <sys:String x:Key="Str_TrayOpen">EGTransferを開く</sys:String>
+    <sys:String x:Key="Str_TrayContacts">連絡先を表示</sys:String>
+    <sys:String x:Key="Str_TrayExit">終了</sys:String>
+    <sys:String x:Key="Str_TrayStillRunning">EGTransferはトレイで実行中です。終了するにはアイコンを右クリックしてください。</sys:String>
+    <sys:String x:Key="Str_IncomingFileTitle">受信ファイル</sys:String>
+    <sys:String x:Key="Str_StartInTray">トレイに最小化して起動</sys:String>
+    <sys:String x:Key="Str_CloseToTrayTitle">ウィンドウを閉じるとき</sys:String>
+    <sys:String x:Key="Str_CloseToTrayDesc">Xを押したときの動作を選択します。バックグラウンドなら受信を続けられます。</sys:String>
+    <sys:String x:Key="Str_CloseActionTray">バックグラウンドで待機（トレイ）</sys:String>
+    <sys:String x:Key="Str_CloseActionExit">アプリを終了</sys:String>
+    <sys:String x:Key="Block_Retry">再試行</sys:String>
+    <sys:String x:Key="Block_Exit">終了</sys:String>
+    <sys:String x:Key="Block_Checking_Title">確認中…</sys:String>
+    <sys:String x:Key="Block_Checking_Text">EGTransferに接続しています。最大1分ほどかかる場合があります。</sys:String>
+    <sys:String x:Key="Block_NoInternet_Title">インターネット接続がありません</sys:String>
+    <sys:String x:Key="Block_NoInternet_Text">Wi-Fiまたは有線LANに接続して再試行してください。</sys:String>
+    <sys:String x:Key="Block_ServerDown_Title">サーバーに接続できません</sys:String>
+    <sys:String x:Key="Block_ServerDown_Text">しばらくしてから再試行してください。DNS、広告ブロッカー、ファイアウォールを確認してください。</sys:String>
+    <sys:String x:Key="Block_Vpn_Title">VPNが検出されました</sys:String>
+    <sys:String x:Key="Block_Vpn_Text">EGTransferはVPN環境では動作しません。オフにして再試行してください。</sys:String>
+    <sys:String x:Key="Block_Country_Title">お住まいの国では利用できません</sys:String>
+    <sys:String x:Key="Block_Country_Text">お住まいの国でのEGTransferの利用は許可されていません。</sys:String>
+</ResourceDictionary>
